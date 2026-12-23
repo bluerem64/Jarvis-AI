@@ -1,0 +1,9 @@
+anthropic==2.25.0
+faster-whisper==1.2.1
+httpx2==2.18.1
+kokoro-onnx==0.6.1
+keyring==25.7.0
+numpy==2.5.5
+pillow==13.0.0
+PySide6-Essentials==6.12.1
+sounddevice==0.5.6
